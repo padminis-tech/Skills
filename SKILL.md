@@ -1366,7 +1366,10 @@ For each Downstream CRD, perform this check first:
 11. **Relation Entry on existing custom field** -> **1**
 12. **Carry Over** -> **0**
 13. **Product Gap** -> **1**
-14. **Additional Properties** -> **1 per field**; translations: 1 count per 5 per field
+14. **Additional Properties** -> **1 per field** (applies ONLY when adding or modifying 
+additional properties — e.g. ERP Exportable, AN Field, Reportable — on an **existing** 
+custom field; when these properties are set as part of **new field creation**, they are 
+bundled into Rule 1 and are NOT separately chargeable); translations: 1 count per 5 per field
 15. **Baseline Code** -> **1 per field**
 16. **Same field across multiple document types** -> **1 total** — the field counts as **1 single unit** regardless of how many document types it appears on. Do NOT add Rule 16 on top of another rule (e.g. Rule 1 + Rule 16 ≠ 2). When Rule 16 applies, it IS the total count = 1.
 
